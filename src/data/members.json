@@ -72,7 +72,7 @@
     "slug": "vangelis-bouzoukas",
     "name": "Vangelis Bouzoukas",
     "title": "Director, Product Design @ Vialto",
-    "website": "https://www.vanbouzoukas.com",
+    "website": "https://vanbouzoukas.com",
     "avatarHash": "bc6c702e9cbf",
     "avatar": "vangelis-bouzoukas.png"
   },
@@ -384,6 +384,13 @@
     "name": "Erin Potter",
     "avatarHash": "8b9b7a40db46",
     "avatar": "erin-potter.png"
+  },
+  {
+    "slug": "natalie-slater",
+    "name": "Natalie Slater",
+    "title": "UX, Customer & Design Systems, @Nutrien",
+    "avatarHash": "11ce390aab37",
+    "avatar": "natalie-slater.png"
   },
   {
     "slug": "caleb-smith",
