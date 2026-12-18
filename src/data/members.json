@@ -18,6 +18,15 @@
     "avatar": "alecdanz.jpg"
   },
   {
+    "slug": "andrei-alikimovich",
+    "name": "Andrei Alikimovich",
+    "title": "Principal Product Designer @ Remitly",
+    "linkedin": "https://linkedin.com/in/alikimovich",
+    "website": "https://x.com/lkmvch",
+    "avatarHash": "5e5bfb35abbc",
+    "avatar": "andrei-alikimovich.jpg"
+  },
+  {
     "slug": "peter-michaels-allen",
     "name": "Peter Michaels Allen",
     "title": "Design & Agentic Engineering",
@@ -173,6 +182,14 @@
     "website": "https://kevincoyle.co.uk",
     "avatarHash": "9c8f61336751",
     "avatar": "kevin-coyle.jpg"
+  },
+  {
+    "slug": "robert-crocker",
+    "name": "Robert Crocker",
+    "linkedin": "http://www.linkedin.com/in/robertcrocker",
+    "website": "http://www.robcrock.com",
+    "avatarHash": "1ccd7891da34",
+    "avatar": "robert-crocker.png"
   },
   {
     "slug": "bobby-davis",
