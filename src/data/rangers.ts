@@ -16,4 +16,9 @@ export const RANGERS = [
   { slug: 'toniann-drenckhahn', name: 'ToniAnn Drenckhahn' },
   { slug: 'robin-di-capua', name: 'Robin Di Capua' },
   { slug: 'doug-neiner', name: 'Doug Neiner' },
+  { slug: 'grace-han', name: 'Grace Han' },
+  { slug: 'maya-hampton', name: 'Maya Hampton' },
+  { slug: 'rebecca-ostrich', name: 'Rebecca Ostrich' },
+  { slug: 'jeremy-elder', name: 'Jeremy Elder' },
+  { slug: 'lauren-basser', name: 'Lauren Basser' },
 ];
